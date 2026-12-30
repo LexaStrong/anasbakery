@@ -1,0 +1,16 @@
+{
+  "name": "Ana's Bakery — God Is With Us",
+  "short_name": "Ana's Bakery",
+  "description": "Freshly baked Sugar, Butter, Tea, Coconut, Chocolate, and Brown bread in Little Roses, Ashaley Botwe, Accra.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#190c05",
+  "theme_color": "#ffa300",
+  "icons": [
+    {
+      "src": "assets/images/sugar-bread.webp",
+      "sizes": "736x599",
+      "type": "image/webp"
+    }
+  ]
+}
